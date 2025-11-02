@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900'>
+  <rect width='100%' height='100%' fill='#0e0e0e'/>
+  <rect x='0' y='650' width='1600' height='250' fill='#1a381a'/>
+  <circle cx='400' cy='650' r='80' fill='#223c22'/>
+  <circle cx='600' cy='680' r='60' fill='#254025'/>
+  <text x='50' y='120' font-size='64' fill='#c9c9c9' font-family='Georgia, serif'>Wagyu Field — placeholder</text>
+</svg>

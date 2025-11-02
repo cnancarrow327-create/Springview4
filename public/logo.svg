@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='800'>
+  <rect width='100%' height='100%' fill='#111'/>
+  <circle cx='400' cy='300' r='160' fill='#bfa14a'/>
+  <text x='400' y='560' text-anchor='middle' font-size='64' fill='#cfcfcf' font-family='Georgia, serif'>Noosa Wagyu</text>
+</svg>
